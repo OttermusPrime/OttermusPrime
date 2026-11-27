@@ -1,1 +1,1 @@
-if i ask nicely can someone make me a cool github in return for a cool strawpage 🥺
+if i ask nicely can someone make me a cool readme in return for a cool strawpage 🥺
