@@ -8,9 +8,9 @@
 <p align="center">
  $\color{#4E967D}\text{ keegan }$
 <p align="center">
- $\color{#4E9659}\text{16|}\color{#4E967D}\text{he . him}$
+ $\color{#4E9659}\text{16 |}\color{#4E967D}\text{ he . him}$
 <p align="center">
-$\color{#4E9659}\text{<15/10/263}\color{#4E9659}\text{taken !!}$
+$\color{#4E9659}\text{15/10/26 }\color{#4E9659}\text{ taken !!}$
 <p align="center">
  $\color{#4E967D}\text{ readme made by my bf ty ilysm }$
 
