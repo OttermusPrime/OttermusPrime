@@ -33,7 +33,7 @@
 </p>
 
 <p align="center">
-<sub align="center"> ill fix the 'insert' links later #lazychud <sub>
+<sub align="center"> sign strawpage guys... <sub>
 
 <p align="center">
 <sub align="center">readme made by my bf <3 <sub>
