@@ -11,20 +11,20 @@
 
 <!-- TYPING ANIMATION -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Courier+New&weight=600&size=20&duration=3000&pause=1000&color=568754&center=true&vCenter=true&width=600&lines=insert+insert+insert+insert+;insert+insert+insert"
+  <img src="https://readme-typing-svg.demolab.com/?font=Courier+New&weight=600&size=20&duration=3000&pause=1000&color=568754&center=true&vCenter=true&width=600&lines='away+n'bile+yer+heid!'+;'english+mactavish..'"
        alt="Typing animation">
 
 <p align="center">
 <sub align="center"> keegan // marine <sub>
 
 <p align="center">
-  <sup>he , him // 16 // taken <3 </sup>
+  <sup>he , him // 16 // soap mactavish irl </sup>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/INSERT-white?style=flat-square&labelColor=568754">
-  <img src="https://img.shields.io/badge/INSERT-grey?style=flat-square&labelColor=568754">
-  <img src="https://img.shields.io/badge/INSERT-white?style=flat-square&labelColor=568754">
+  <img src="https://img.shields.io/badge/something-white?style=flat-square&labelColor=568754">
+  <img src="https://img.shields.io/badge/something-grey?style=flat-square&labelColor=568754">
+  <img src="https://img.shields.io/badge/something-white?style=flat-square&labelColor=568754">
 </p>
 
 
@@ -33,7 +33,7 @@
 </p>
 
 <p align="center">
-<sub align="center"> sign strawpage guys... <sub>
+<sub align="center"> 15/10/11 | i love my pretty boy <3  <sub>
 
 <p align="center">
 <sub align="center">readme made by my bf <3 <sub>
