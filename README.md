@@ -18,13 +18,13 @@
 <sub align="center"> keegan // marine <sub>
 
 <p align="center">
-  <sup>he , him // 16 // soap mactavish irl </sup>
+  <sup>he , him // 16 // if u yume my irls dni </sup>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/something-white?style=flat-square&labelColor=568754">
-  <img src="https://img.shields.io/badge/something-grey?style=flat-square&labelColor=568754">
-  <img src="https://img.shields.io/badge/something-white?style=flat-square&labelColor=568754">
+  <img src="https://img.shields.io/badge/soap mactavish irl-white?style=flat-square&labelColor=568754">
+  <img src="https://img.shields.io/badge/gaz garrick irl-grey?style=flat-square&labelColor=568754">
+  <img src="https://img.shields.io/badge/keegan russ irl-white?style=flat-square&labelColor=568754">
 </p>
 
 
