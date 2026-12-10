@@ -42,3 +42,6 @@
 <img width="500" src="https://github.com/user-attachments/assets/9400b8bc-2c18-4200-a363-a93efea272f3"><br>
 
 
+
+<p align="center">
+<sub align="center"> can people pls be my friend im lonely & introverted as FUCK <sub>
