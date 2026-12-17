@@ -33,7 +33,7 @@
 </p>
 
 <p align="center">
-<sub align="center"> 15/10/11 | i love my pretty boy <3  <sub>
+<sub align="center"> 15/10/26 | i love my pretty boy <3  <sub>
 
 <p align="center">
 <sub align="center">readme made by my bf <3 <sub>
